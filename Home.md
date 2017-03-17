@@ -1,1 +1,1 @@
-This wiki is about [esoteric polyglot](https://github.com/kenrube/Esopoly) creating: [**en**](https://github.com/kenrube/Esopoly/wiki/Steps) | [**ru**](https://github.com/kenrube/Esopoly/wiki/Шаги)
+This wiki is about [esoteric polyglot](https://github.com/kenrube/Esopoly) creating: [**en**](https://github.com/kenrube/Esopoly/wiki/History) | [**ru**](https://github.com/kenrube/Esopoly/wiki/История)
