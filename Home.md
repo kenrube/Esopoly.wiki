@@ -1,1 +1,1 @@
-This wiki is about [esoteric polyglot](https://github.com/kenrube/Esopoly) creating: [**en**](https://github.com/kenrube/Esopoly/wiki/Process-of-creation) | [**ru**](https://github.com/kenrube/Esopoly/wiki/Процесс-создания)
+This wiki on how [esoteric polyglot](https://github.com/kenrube/Esopoly) was created: [**en**](https://github.com/kenrube/Esopoly/wiki/Process-of-creation) | [**ru**](https://github.com/kenrube/Esopoly/wiki/Процесс-создания)
