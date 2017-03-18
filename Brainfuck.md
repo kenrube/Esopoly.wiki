@@ -25,3 +25,4 @@ https://fatiherikli.github.io/brainfuck-visualizer/
 <<><<>><><>><<><><>>
 <<><><<>><><><><><><><
 ```
+В конце занята только 1 ячейка
