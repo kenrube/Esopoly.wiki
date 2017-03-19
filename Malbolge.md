@@ -28,9 +28,87 @@
 ```
 ooooooi/iojpo*pivojji/oovvoipooooo/oo*o<o/oo/iojo/oo/o/joijoo/ooooooooooooooooooooooooooooooo*p<*p<*ppp<*ppp<opp<*p<pp<pp<o*<*op<o*p<*op<*p<*p<pp<*p<v
 ```
-Или то же самое в виде, пригодном для исполнения интерпретатором языка:
+Впоследствии некоторые инструкции были заменены, поскольку делали некорректным исходный код программы на каком-нибудь другом языке. Плюс были добавлены 2 пустые инструкции практически в самом конце - точной причины я не помню, возможно, это была попытка добавить Befunge. Итоговый вид:
 ```
-DCBA@?\nZ;|38x0SA3tsN`.-98*G"'&%$#S!~`|<zLxwI5tWrDpoAm?Oj)Lgf8dcba`_^]\[ZYXWVUTSRQPONMLKJIHGF(>b%;_"876Z{321U5.-Qr*N('K%$H(hEf${A!aw=^zs9Zp6Wm3kj0Qg-x
+ooooooi/iojpo*pivojji/ijvvoipooooo/oi*p<o/oo/iojo/oo/o/joijoo/ooooooo<ojooo<ooooooooooooooooo*p<*p<*ppp<*ppp<opp<*p<pp<pp<o*<*op<o*p<*op<*p<*p<pp<*poo<v
+```
+```
+ooooooi     jump
+/io         data for 'M'
+jpo         data for 'a'
+*pivo       data for 'l'
+jji/i       data for 'b'
+jvvo        data for 'o'
+ipo         data for 'l'
+ooo         data for 'g'
+o/o         data for 'e'
+i*p         data for ' '
+<o/o        data for 'p'
+o/io        data for 'r'
+jo/o        data for 'o'
+o/o         data for 'g'
+/jo         data for 'r'
+ijo         data for 'a'
+o/ooo       data for 'm'
+oooo<ojooo<ooooooooooooooooo
+*p<         print 'M'
+*p<         print 'a'
+*ppp<       print 'l'
+*ppp<       print 'b'
+opp<        print 'o'
+*p<         print 'l'
+pp<         print 'g'
+pp<         print 'e'
+o*<         print ' '
+*op<        print 'p'
+o*p<        print 'r'
+*op<        print 'o'
+*p<         print 'g'
+*p<         print 'r'
+pp<         print 'a'
+*poo<       print 'm'
+v           stop
+```
+Или то же самое в виде, пригодном для исполнения интерпретатором языка:
+```Malbolge
+DCBA@?\nZ;|38x0SA3tsN`Lo98*G"'&%$#S!>`v<zLxwI5tWrDpoAm?Oj)Lgf8dcba`_^|\?ZYXvVUTSRQPONMLKJIHGF(>b%;_"876Z{321U5.-Qr*N('K%$H(hEf${A!aw=^zs9Zp6Wm3kj0Qglk+v
+```
+```
+DCBA@?\     jump
+nZ;         data for 'M'
+|38         data for 'a'
+x0SA3       data for 'l'
+tsN`L       data for 'b'
+o98*        data for 'o'
+G"'         data for 'l'
+&%$         data for 'g'
+#S!         data for 'e'
+>`v         data for ' '
+<zLx        data for 'p'
+wI5t        data for 'r'
+WrDp        data for 'o'
+oAm         data for 'g'
+?Oj         data for 'r'
+)Lg         data for 'a'
+f8dcb       data for 'm'
+a`_^|\?ZYXvVUTSRQPONMLKJIHGF
+(>b         print 'M'
+%;_         print 'a'
+"876Z       print 'l'
+{321U       print 'b'
+5.-Q        print 'o'
+r*N         print 'l'
+('K         print 'g'
+%$H         print 'e'
+(hE         print ' '
+f${A        print 'p'
+!aw=        print 'r'
+^zs9        print 'o'
+Zp6         print 'g'
+Wm3         print 'r'
+kj0         print 'a'
+Qglk+       print 'm'
+v           stop
 ```
 Можете проверить этот исходный код, запустив его, например, в [дебаггере Маттиаса Эрнста](http://www.matthias-ernst.eu/malbolge/debugger.html).
 
