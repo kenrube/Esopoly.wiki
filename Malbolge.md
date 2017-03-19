@@ -28,9 +28,9 @@
 ```
 ooooooi/iojpo*pivojji/oovvoipooooo/oo*o<o/oo/iojo/oo/o/joijoo/ooooooooooooooooooooooooooooooo*p<*p<*ppp<*ppp<opp<*p<pp<pp<o*<*op<o*p<*op<*p<*p<pp<*p<v
 ```
-Впоследствии некоторые инструкции были заменены, поскольку делали некорректным исходный код программы на каком-нибудь другом языке. Плюс были добавлены 2 пустые инструкции практически в самом конце - точной причины я не помню, возможно, это была попытка добавить Befunge. Итоговый вид:
+Впоследствии некоторые инструкции были заменены, поскольку они делали некорректным исходный код программы на другом языке. Плюс были добавлены 2 пустые инструкции практически в самом конце - точной причины я не помню, возможно, это была попытка добавить Befunge (не взлетело :). Итоговый вид:
 ```
-ooooooi/iojpo*pivojji/ijvvoipooooo/oi*p<o/oo/iojo/oo/o/joijoo/ooooooo<ojooo<ooooooooooooooooo*p<*p<*ppp<*ppp<opp<*p<pp<pp<o*<*op<o*p<*op<*p<*p<pp<*poo<v
+ooooooi/iojpo*pivojji/ijvvoipooooo/ji*p<o/oo/iojo/oo/o/joijpo/oopop<p<*p*o*<*ppo**p<pp*<oppoo*p<*p<*ppp<*ppp<opp<*p<pp<pp<o*<*op<**p<*op<*p<*p<pp<*poo<v
 ```
 ```
 ooooooi     jump
@@ -41,16 +41,19 @@ jji/i       data for 'b'
 jvvo        data for 'o'
 ipo         data for 'l'
 ooo         data for 'g'
-o/o         data for 'e'
+o/j         data for 'e'
 i*p         data for ' '
 <o/o        data for 'p'
 o/io        data for 'r'
 jo/o        data for 'o'
 o/o         data for 'g'
 /jo         data for 'r'
-ijo         data for 'a'
-o/ooo       data for 'm'
-oooo<ojooo<ooooooooooooooooo
+ijp         data for 'a'
+o/oop       data for 'm'
+op<p<*p     do nothing (some instructions between data & code)
+*o*<*pp     --//--
+o**p<pp     --//--
+*<oppoo     --//--
 *p<         print 'M'
 *p<         print 'a'
 *ppp<       print 'l'
@@ -61,7 +64,7 @@ pp<         print 'g'
 pp<         print 'e'
 o*<         print ' '
 *op<        print 'p'
-o*p<        print 'r'
+**p<        print 'r'
 *op<        print 'o'
 *p<         print 'g'
 *p<         print 'r'
@@ -71,7 +74,7 @@ v           stop
 ```
 Или то же самое в виде, пригодном для исполнения интерпретатором языка:
 ```Malbolge
-DCBA@?\nZ;|38x0SA3tsN`Lo98*G"'&%$#S!>`v<zLxwI5tWrDpoAm?Oj)Lgf8dcba`_^|\?ZYXvVUTSRQPONMLKJIHGF(>b%;_"876Z{321U5.-Qr*N('K%$H(hEf${A!aw=^zs9Zp6Wm3kj0Qglk+v
+DCBA@?\nZ;|38x0SA3tsN`Lo98*G"'&%$#Sc>`v<zLxwI5tWrDpoAm?Oj)Laf8dc\aZ~X|?U=Y;v9ONS54JnHG/jJCBGF(>b%;_"876Z{321U5.-Qr*N('K%$H(hEf${Abaw=^zs9Zp6Wm3kj0Qglk+v
 ```
 ```
 DCBA@?\     jump
@@ -82,16 +85,19 @@ tsN`L       data for 'b'
 o98*        data for 'o'
 G"'         data for 'l'
 &%$         data for 'g'
-#S!         data for 'e'
+#Sc         data for 'e'
 >`v         data for ' '
 <zLx        data for 'p'
 wI5t        data for 'r'
 WrDp        data for 'o'
 oAm         data for 'g'
 ?Oj         data for 'r'
-)Lg         data for 'a'
-f8dcb       data for 'm'
-a`_^|\?ZYXvVUTSRQPONMLKJIHGF
+)La         data for 'a'
+f8dc\       data for 'm'
+aZ~X|?U     do nothing (some instructions between data & code)
+=Y;v9ON     --//--
+S54JnHG     --//--
+/jJCBGF     --//--
 (>b         print 'M'
 %;_         print 'a'
 "876Z       print 'l'
@@ -102,7 +108,7 @@ r*N         print 'l'
 %$H         print 'e'
 (hE         print ' '
 f${A        print 'p'
-!aw=        print 'r'
+baw=        print 'r'
 ^zs9        print 'o'
 Zp6         print 'g'
 Wm3         print 'r'
