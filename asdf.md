@@ -1,3 +1,4 @@
+Язык регистронезависимый, что позволяет задействовать по 2 символа на 1 инструкцию.
 ```asdf
 DASAsSDAafdaSFfAassadsaD                                               head
 |asAAsaA|SssAsaA|     aa|sSSAsAa|     aA|     aa|     aA|SSsaSaa|      print 'a'
