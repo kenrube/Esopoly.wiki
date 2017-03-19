@@ -37,9 +37,7 @@ http://ws2js.luilak.net/interpreter.html
 >v--               pop & print 'r'
 >v--               pop & print 'a'
 >v--               pop & print 'm'
-v
-v
-v
+vvv                finish
 ```
 ```Whitespace
 head    
