@@ -95,7 +95,7 @@ ooooooi/iojpo*pivojji/ijvvoipooooo/ji*p<o/oo/iojo/oo/o/joijpo/oopop<p<*p*o*<*ppo
 ```
 Или в более наглядном представлении, где видно, какая часть исходника за что отвечает:
 ```
-ooooooi     jump
+ooooooi         jump
 ,_____/
 |   /io         data for 'M'
 |   jpo         data for 'a'
@@ -139,7 +139,7 @@ v               stop
 ```Malbolge
 DCBA@?\nZ;|38x0SA3tsN`Lo98*G"'&%$#Sc>`v<zLxwI5tWrDpoAm?Oj)Laf8dc\aZ~X|?U=Y;v9ONS54JnHG/jJCBGF(>b%;_"876Z{321U5.-Qr*N('K%$H(hEf${Abaw=^zs9Zp6Wm3kj0Qglk+v
 ```
-Или более наглядно (не пытайтесь запустить этот код в интерпретаторе - Malbolge на дух не воспринимает комментарии, считая их частью своего кода):
+Или более наглядно (не пытайтесь запустить этот код в интерпретаторе - Malbolge на дух не переносит комментарии, считая их частью своего кода):
 ```
 DCBA@?\     jump
 nZ;         data for 'M'
