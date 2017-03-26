@@ -37,7 +37,7 @@ s   2 -> 1, сбросить флаг
 ```
 Однако, есть у языка одна приятная особенность, которая позволит нам укоротить этот исходник в общем исходном коде: он регистронезависим, что позволяет задействовать по 2 символа на 1 инструкцию (`a`/`A`, `s`/`S`). После встраивания исходник будет выглядеть так:
 ```asdf
-DASAsSDAafdaSFfAas                                                     head
+DASAsSDAafdaSFfAassadsaD                                               head
 |asAAsaA|SssAsaA|     aa|sSSAsAa|     aA|     aa|     aA|SSsaSaa|      print 'a' (01100001)
 |ssSasaa|SSsASAA|     aa|     Aa|sSsaSaa|     AA|sSsAsaa|     Aa|      print 's' (01110011)
 |SsSasAa|sssAsAA|     Aa|ssSAsaa|     Aa|sSsaSaa|sssASaa|     aA|      print 'd' (01100100)
