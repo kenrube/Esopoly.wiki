@@ -1,5 +1,12 @@
+[**EXCON**](http://esolangs.org/wiki/EXCON) - еще один минималистичный язык программирования, работающий по тому же принципу, что и предыдущие 2 языка: есть пул из 8 бит, которые формируются отдельно друг от друга и затем выводятся как ASCII-символ в консоль.
+
+Пройдясь по инструкциям, придумать алгоритм формирования не составит ни малейшего труда:
+ 1. Выставляем все биты в 0: `:`. Указатель размещается в ячейке #7, последней
+ 2. Если бит равен 1, вызываем `^<`, иначе просто смещаемся влево: `<`
+ 3. После того, как сформировали весь пул, выводим его на печать командой `!`
+
+Исходник на EXCON:
 ```EXCON
-<^                     head
 :^<<^<<<<^!            print 'E' (01000101)
 :<<<^<^<<^!            print 'X' (01011000)
 :^<^<<<<<^!            print 'C' (01000011)
@@ -14,3 +21,73 @@
 :^<<<<<^<^!            print 'a' (01100001)
 :^<<^<^<<^<^!          print 'm' (01101101)
 ```
+После встраивания в общий код к нему добавится *head* = `<^`.
+
+Объединяем все языки, которые у нас есть на данный момент:
+```
+DooAooooooo3oo0SA3osooooooooooooooSo>oo<oooooooooDooAooooooafodooaoooooooooooooSooooooooooooFo
+>oooooooooo321oo.-ooooooooooooofooAoaoo^osoooooo3oo0oooo+oo:sooooa3o1oo>>o+dosaooooo11ooDo++oo
+oasAooooooooo1ooAos+aoooo+oooooo1ASooo+^os[ooooso11oAoooo<oosooooaoo1Aoooo+oooaooooo100ooo++oo
+oasoooooooooo10SS32+0oooo+ooooo2o0Aooo+oosooooo3o10oAoo++ooaoooooaoo1Aoooo+oooaooooo11oooo++oo
+>aaAooooooooo1oSS-s1aooo]ooooooo1oSoaa<^osoooooso11S.oo>+ooasooooaoo10oooo+oooaSoooo11oooo++So
+oosAooooooo32o0SAo2+0oooo+[oooo2o0Aoaa<ooooooooo2200Aoo++ooasooooooo1ooooS+oosaSoooo10oooo++oo
+oaaAoooooooo210oAos+ooooo+oooooo1oSooo+oosoooooo2100Aoo>oooosooooaoo10oo-oooooaooo]2100ooooAoo
+oa<oooooooo3o1oS.os>ooooo+oooo3o1oSoao+oosooooooo11oAoo++ooasoooo[o21oooo<ooossoooo3110o--oAoo
+oosAoooooooooo0oA-o10oo-ooooooooo0Ao>aooosooooosoo0SA-oooooosoo]oa3o10ooo<ooooaoo^o211oo-ooAoo
+oasooo!ooo:o21oS.os+aoooo+oooooo1oSoaa+oosoooooso110ooo++ooosooooooo1AoooS+oooaooooo100ooo++oo
+oaaAoooooooooo0o.oo+0oooo+ooooooo0Aoao+oosoooooso110ooo++ooosooooaoo10o.-Sooooaoooooo00o--oAoo
+oaaooooooooooo0SS-so0oo-ooooooooo0Ao-oooosooooooo10oA--ooooaoooooaoo10o.>o+oooaSooooo00ooo++So
+oosAooo[<ooooo0SAoo+0oooo+ooooooo0Aoaa+oosoooooso10SAoo++ooosooooaoo10o>-oooooaooo]o200ooooAoo
+oa<Aooooooo3o10o.oo>aoooo+oooooo10Sooo+oosooooos3200Aoo++ooosoooo[o2o0ooo<ooooaoo^o2200o--oAoo
+oosoooooooo3o10SS-o10oo-oooooo32o0Ao>oooosooooo3o100A-oooooaooo]oaoo10ooo<ooooaoo^oo11oo--oAoo
+oaaAooooooooo1oo.32+aoooo+ooooo21oAoaa+ooosoooooso11SAoo++ooosooooao21Aoooo+oooaooo3o100ooo++o
+ooaaAooooooo3o10S.os>0oooooooooooo0So>a+oosoooooo211oAoo++ooaoooooao21Aoooo+oooaooooo11oooo++o
+ooaaAoooooooo210oAo2+aoooo+[oooo210Sooo<oosooooos2o00Aoo++ooosooooaooo0oooo+oooaoooooo00ooo+Ao
+o>aaAooooooooo1oSS-s10ooo]ooooo3o1oAooo<^osoooooo!100.ooooooaooooo[oo10oo-oo:ooaoo^]o100ooooAo
+ooa<oooooooo32o0SSos+aoooo+oooooo10Sooa+ooooooooo2200Aoo++ooosoooooooo0o.oS+oosaSooooo00ooo+Ao
+ooaaAoooooooooo0S.-s1ooo-ooooooo210So-aooosoooooo211o.--ooooaoooooao21Aoo-oooooaSoooo100o--ooo
+ooosooooooooo210SA-s10oo-ooooooo21oAo-aooosoooooso100.oo++ooosooooaoo10oooS+oooaooo3o100ooo++o
+ooaaAooooooo32o0oAo2+0oooo+ooooo2o0Aoaa+oosooooos2200ooo++ooosooooao2o0oooS+oooaoooo2200.oooAo
+o>osooooooooooo0SSoo+0oooo+oooooo10Aooo+oosooooooo100Aoo+oooaooooo[oo^0ooo<ooooaoooooo00o--oAo
+ooosooooooooooo0SS-oo0oo-ooooooooo0Ao>oooosoooooooo00A-oooooaooo]oaooo0ooo<ooooaSooooo00o-oooo
+ooosooooooooooo0S.oo+0oooo+ooooooo0Aooo+oosoooooooo00Aoo++<oaoooooaooo0o>oo+oooaoooooo00ooo++o
+ooaaooooooooooo0SSos+0oooo+ooooooo0Aooo+oosoooooooo00Aoo+oooasoooooooo0o.oS<ooooSooo210oooooAo
+o>osAoooo<oooo10oAo21aoo^ooooo!oo1oAoaaoo:sooooos211SAoo>ooooso^ooao21Aooo<ooooaoo^oo11oooooAo
+o>osooo>o<ooo21oSSo21aoo^ooooooo21oSoaa<^osooooos3100ooo>o<oosooooaoo10o>oS<oooaooooo100ooooAo
+o>aaooo>o<oooo10SSos1aoo^ooooo!oo1oSoaaoo:oooooooo110Aoo>o<oaso^oooooo0oo>S<ooooSo^oo100ooooAo
+ooosAoo>o<ooooo0oA321aoo^ooooooo210Aoaao<oooooooo2200Aoo>o<oasoooooooo0o>>S<ooooSo^oo!00ooooAo
+ooosA:o>o<ooooo0oAoso0oooooooooooo0So>><<osoooooooo00Aoo>o<oosooooaooo0oo><ooooaSo^oo!0ooooooo
+oooso:o>o<oooo10SAos>0<ooooooooo2o0Aoaa<<^ooooooooo00Aoo>oooosoooooooo0o>oS<ooooSo^oo110ooooAo
+o>osAoo>o<ooo21ooAos10oo^ooooo!o2o0Sooooo:soooooo2o00Aoo>o<ooso^ooaooo0o>><<oooaooooo10oooooAo
+ooasooo>o<ooo210SS3o1aoo^oooooooo1oSoaa<^osoooooso11SAoo>o<ooso^ooaoo1ooo>oooooaooooo11ooooooo
+ooooooo!ooo:oo1ooooo1ooo^oooooooo1oooo><o^oooooooo110ooo>o<oooooooo32^0oo><ooooooo^o210ooooooo
+o>o<ooo>o<ooo210ooooo0oo^ooooooooo0ooo><^oooooooo210oooooooooooooo!oo1oooooo:ooooo^o211ooooooo
+o>o<oo^>o<ooo21ooooo1ooo^ooooooo2oooo>><<oooooooo22ooooo>o<oooo^oooo2oooooo<oooooo^o22oooooooo
+o>ooooo!ooo:o2ooooo21oooooooooooo1oooo><^ooooooooo1ooooo>o<ooooooooo21oo>><<oooooo^oo1oooooooo
+o>o<o^o>o<ooo21ooooo1ooo^ooooo!oo1ooooooo:ooooooo211ooooooooooo^oooo21oo>><<ooooooooo1oooooooo
+o>o<ooo>o<ooo21ooooo1o<ooooooooo2oooo>oo^oooooooo22ooooo>o<oooo^oo!o2ooooooo:ooooo^o22oooooooo
+o>o<ooo>o<ooo2ooooo21ooo^ooooooo21oooo><^ooooooooo1ooooo>o<ooooooooo21ooo><ooooooo^oo1oooooooo
+o>o<o^o!ooooo21ooooo1ooooooooooo21oooooooooooooooo11oooooooooooooooo21ooooooooooooooo11ooooooo
+ooooooooooooo21ooooo1ooooooooooo2oooooooooooooooo22ooooooooooooooooo2ooooooooooooooo22oooooooo
+ooooooooooooo2ooooo21ooooooooooo21oooooooooooooooo11oooooooooooooooo21ooooooooooooooo1oooooooo
+ooooooooooooo21ooooo1ooooooooooo21oooooooooooooooo1ooooooooooooooooo21ooooooooooooooo1oooooooo
+ooooooooooooo21ooooo1ooooooooooo21oooooooooooooooo1ooooooooooooooooo2ooooooooooooooo22oooooooo
+ooooooooooooo2ooooo2oooooooooooo2oooooooooooooooo221ooooooooooooooooo1oooooooooooooo211ooooooo
+oooooooooooooo1ooooo1oooooooooooo1ooooooooooooooo211oooooooooooooooo21ooooooooooooooo1oooooooo
+ooooooooooooo21ooooo1ooooooooooo2oooooooooooooooo22ooooooooooooooooo2ooooooooooooooo22oooooooo
+ooooooooooooo2ooooo21ooooooooooo21oooooooooooooooo1ooooooooooooooooo21ooooooooooooooo1oooooooo
+ooooooooooooo21ooooo1oooooooooooo1ooooooooooooooo211oooooooooooooooo21ooooooooooooooo1oooooooo
+ooooooooooooo21ooooo1ooooooooooo21oooooooooooooooo1ooooooooooooooooo2ooooooooooooooo22oooooooo
+ooooooooooooo2ooooo2oooooooooooo2oooooooooooooooo221ooooooooooooooooo1oooooooooooooo211ooooooo
+oooooooooooooo1oooo21oooooooooooo1oooooooooooooooo1ooooooooooooooooo21ooooooooooooooo1oooooooo
+ooooooooooooo21ooooo1ooooooooooo21oooooooooooooooo1ooooooooooooooooo2ooooooooooooooo22oooooooo
+ooooooooooooo2ooooo2oooooooooooo2oooooooooooooooo221ooooooooooooooooo1ooooooooooooooo1oooooooo
+ooooooooooooo21ooooo1ooooooooooo21oooooooooooooooo11oooooooooooooooo21ooooooooooooooo1oooooooo
+ooooooooooooo21ooooo1ooooooooooo21oooooooooooooooo1ooooooooooooooooo2ooooooooooooooo22oooooooo
+ooooooooooooo2ooooo2oooooooooooo2oooooooooooooooo221oooooooooooooooo21ooooooooooooooo1oooooooo
+ooooooooooooo21ooooo1oooooooooooo1oooooooooooooooo1ooooooooooooooooo21ooooooooooooooo1oooooooo
+ooooooooooooo21ooooo1ooooooooooo21oooooooooooooooo1ooooooooooooooooo21ooooooooooooooo1oooooooo
+ooooooooooooo21ooo3ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+```
+
+Отлично, остался [последний](https://github.com/kenrube/Esopoly/wiki/Whitespace).
