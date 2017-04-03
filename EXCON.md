@@ -25,8 +25,8 @@
 
 Объединяем все языки, которые у нас есть на данный момент:
 ```
-DooAooooooo3oo0SA3osooooooooooooooSo>oo<oooooooooDooAooooooafodooaoooooooooooooSooooooooooooFo
->oooooooooo321oo.-ooooooooooooofooAoaoo^osoooooo3oo0oooo+oo:sooooa3o1oo>>o+dosaooooo11ooDo++oo
+DCBA@?\nZ;|38x0SA3tsN`Lo98*G"'&%$#S!>`v<zLxwI5tWrDpoAm?Oj)Lgf8dcba`_^|\?ZYXvVUTSRQPONMLKJIHGF(
+>b%;_"876Z{321U5.-Qr*N('K%$H(hEf${A!aw=^zs9Zp6Wm3kj0Qglk+vo:sooooa3o1oo>>o+dosaooooo11ooDo++oo
 oasAooooooooo1ooAos+aoooo+oooooo1ASooo+^os[ooooso11oAoooo<oosooooaoo1Aoooo+oooaooooo100ooo++oo
 oasoooooooooo10SS32+0oooo+ooooo2o0Aooo+oosooooo3o10oAoo++ooaoooooaoo1Aoooo+oooaooooo11oooo++oo
 >aaAooooooooo1oSS-s1aooo]ooooooo1oSoaa<^osoooooso11S.oo>+ooasooooaoo10oooo+oooaSoooo11oooo++So
