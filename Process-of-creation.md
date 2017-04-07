@@ -1,9 +1,10 @@
-1. [Idea](https://github.com/kenrube/Esopoly/wiki/Idea)
-2. **Malbolge** source
-3. **Brainfuck** source
-4. **Spoon** source
-5. **123** source
-6. **asdf** source
-7. **EXCON** source
-8. **Whitespace** source
-9. Finish
+0. [Idea](https://github.com/kenrube/Esopoly/wiki/Idea)
+1. [**Malbolge** source](https://github.com/kenrube/Esopoly/wiki/Malbolge-source)
+2. [**Brainfuck** source](https://github.com/kenrube/Esopoly/wiki/Brainfuck-source)
+3. [**Spoon** source](https://github.com/kenrube/Esopoly/wiki/Spoon-source)
+4. [**123** source](https://github.com/kenrube/Esopoly/wiki/123-source)
+5. [**asdf** source](https://github.com/kenrube/Esopoly/wiki/asdf-source)
+6. [**EXCON** source](https://github.com/kenrube/Esopoly/wiki/EXCON-source)
+7. [**Whitespace** source](https://github.com/kenrube/Esopoly/wiki/Whitespace-source)
+8. [Finish](https://github.com/kenrube/Esopoly/wiki/Finish)
+9. [Conclusion](https://github.com/kenrube/Esopoly/wiki/Conclusion)
