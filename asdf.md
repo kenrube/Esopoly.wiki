@@ -92,6 +92,6 @@ ooooooooooooo1ooooo1oooooooooooo1oooooooooooooooo110ooooooooooooooooo0oooooooooo
 ooooooooooooo10ooooo0oooooooooooo0ooooooooooooooo10ooooooooooooooooo1ooooooooooooooo11oooooooo
 ooooooooooooo1oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 ```
-К сожалению, ни одного онлайн-интерпретатора asdf не существует, поэтому проверить можно только на [авторском интерпретаторе](http://www.mediafire.com/?81a0ttqr830c218).
+К сожалению, ни одного онлайн-интерпретатора *asdf* не существует, поэтому проверить можно только на [авторском интерпретаторе](http://www.mediafire.com/?81a0ttqr830c218).
 
 Идем [дальше](https://github.com/kenrube/Esopoly/wiki/123), покорять второй язык того же автора.
