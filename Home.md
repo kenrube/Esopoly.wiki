@@ -1,1 +1,1 @@
-This wiki on how [esoteric polyglot](https://github.com/kenrube/Esopoly) was created: [**en**](https://github.com/kenrube/Esopoly/wiki/Process-of-creation) | [**ru**](https://github.com/kenrube/Esopoly/wiki/Процесс-создания). I advise you to read it in order.
+This wiki on how [esoteric polyglot](https://github.com/kenrube/Esopoly) was created: [**en**](https://github.com/kenrube/Esopoly/wiki/Process-of-creation) | [**ru**](https://github.com/kenrube/Esopoly/wiki/Процесс-создания).
