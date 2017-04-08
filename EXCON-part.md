@@ -89,4 +89,6 @@ oooooooooooo21ooooo1oooooooooooo1oooooooooooooooo1ooooooooooooooooo21ooooooooooo
 oooooooooooo21ooooo1ooooooooooo21oooooooooooooooo1ooooooooooooooooo21ooooooooooooooo1ooooooooo
 oooooooooooo21ooo3oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 ```
+You can check it in the [author's interpreter](https://github.com/kenrube/Esopoly/blob/master/sources/EXCON/interpreter.rb), written in Ruby.
+
 Well, the last one is [left](https://github.com/kenrube/Esopoly/wiki/Whitespace-part).
