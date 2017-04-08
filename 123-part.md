@@ -91,6 +91,6 @@ oooooooooooo21ooooo1oooooooooooo1oooooooooooooooo1ooooooooooooooooo21ooooooooooo
 oooooooooooo21ooooo1ooooooooooo21oooooooooooooooo1ooooooooooooooooo21ooooooooooooooo1ooooooooo
 oooooooooooo21ooo3oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 ```
-As you can see, because of `123` the source code has grown a lot in size.
+As you can see, because of `123` the source code has grown a lot in size. You can check it in the [author's interpreter](http://www.mediafire.com/?26si9or79181ndn) ([local copy](https://github.com/kenrube/Esopoly/blob/master/sources/123/interpreter.exe)).
 
 [Follow on](https://github.com/kenrube/Esopoly/wiki/EXCON-part)
