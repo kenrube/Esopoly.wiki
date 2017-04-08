@@ -17,3 +17,25 @@ As it follows from the specification, for the output of the symbol for printing 
 
 Our task is to form the necessary value. In the arsenal of the language, there are 2 instructions that affect the value in `A`: `*` and `p`. Let's take a closer look at them.
 
+The algorithm of the instruction `*`:
+ 1. Convert the value in memory at address `D` into a 10-bit ternary number. Suppose that the source code at position `D` (and since when you load the program into memory it is mapped directly, then at address `D` in memory) is the symbol `~`. We look at the ASCII table, find out that the symbol code is 126. Convert to a ternary number: 11200. Adding zeros on the left to 10 digits: 0000011200.
+ 2. Rotates the digits in a number 1 to the right, i.e., the first becomes the second, the second becomes the third, ... the latter becomes the first. 0000011200 => 0000001120.
+ 3. Write the resulting value to the memory location at address `D`, replacing the old value with it. Then the new value from `D` is copied to register `A`. If we wanted to display the contents of `A` on the screen, what would we get? Convert 0000001120 to the decimal number: 0000001120 => 42 (the value is less than 256, so you do not need to take anything modulo). The symbol #42 in ASCII is `*`. It would have been printed.
+
+The algorithm of the instruction `p` is exactly the same, with one exception: instead of the result of a cyclic shift in `D`, the result of applying the `Crazy` ternary operation proposed by the author to `[D]` and `[A]` is recorded.
+
+It would seem that everything is simple and the algorithm for the generation of any required value is in our pocket, but it was not there. Two of the three registers, `C` and `D`, act as pointers: the first refers to the current instruction, the second to the current position with the data. And when the program is loaded into memory, both registers are initialized to zero. That is, when the program is running, any instruction immediately acts data for its execution.
+
+Let's consider a small example. Let it be the simplest program:
+```
+*<v
+```
+or in an unnormalized form
+```Malbolge
+'bO
+```
+Let's follow the first instruction:
+ 1. ASCII-code `'` is 39. We translate it to a 10-bit ternary number: 0000001110.
+ 2. Cyclic shift to the right: 0000000111.
+ 3. Convert back to decimal: 13. This is a non-graphical character, so the `<` instruction won't print anything on the screen.
+
