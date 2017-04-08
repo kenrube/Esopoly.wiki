@@ -137,4 +137,4 @@ You can try it in the [online interpreter](http://ws2js.luilak.net/interpreter.h
 
 Why did the source become so large after the embedding? I went through a lot of options to make the common source code look as much as possible aesthetically pleasing (assuming, of course, the size of tab character = 1), and eventually came to the fact that it looks good in the general outline of the `X-P` smiley, recreated from the source code in *Whitespace*. `X` is formed from the code for pushing characters to the stack, `-` - from the extraction and output code. `P` was added for the company and, although it also consists of a mixture of spaces and tabs, does not actually perform any actions in the context of *Whitespace* - our program has already completed its execution after 3 consecutive line breaks. Similarly, later, the inscription `ESOTERIC POLYGLOT` was added - too much space left without graffiti :)
 
-Let's not embed it to the common source yet, we will do it at the [last stage](https://github.com/kenrube/Esopoly/wiki/Consolidation).
+Let's not embed it to the common source yet, we will do it at the [last stage](https://github.com/kenrube/Esopoly/wiki/Combination).
