@@ -6,5 +6,5 @@
 5. [**123** part](https://github.com/kenrube/Esopoly/wiki/123-part)
 6. [**EXCON** part](https://github.com/kenrube/Esopoly/wiki/EXCON-part)
 7. [**Whitespace** part](https://github.com/kenrube/Esopoly/wiki/Whitespace-part)
-8. [Finish](https://github.com/kenrube/Esopoly/wiki/Finish)
+8. [Consolidation](https://github.com/kenrube/Esopoly/wiki/Consolidation)
 9. [Conclusion](https://github.com/kenrube/Esopoly/wiki/Conclusion)
