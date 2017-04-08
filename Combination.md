@@ -66,7 +66,7 @@ oooooooooooo21ooo3oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 ooooooooooooooooooo
 ```
 Everything is ready to finally turn this source code into a correct source code for *Malbolge*. For this I used a self-written generator (in *Mathematica*, of course). The algorithm of its operation is approximately the following:
- 1. Translate the *PI* number (not all of course - about 8,000 decimal places us more than enough) in octal value - these figures will come in handy.
+ 1. Translate the *PI* number (not all of course - about 10,000 digits us more than enough) in octal value - these figures will come in handy.
  2. We skip the first 152 instructions - this is the correct *Malbolge* code, nothing is needed to generate.
  3. We are looking at the following instruction. If we don't find `nop` (`o`), we skip it.
  4. If the current instruction is `nop`, take the next digit from the octal representation of *PI* and the instruction counter (mod 94) and use them as a pointer to the row and column respectively in the translation table (we already used it earlier). If the result is one of the instructions of used languages (`[`,`]`,`<`,`>`, `-`,`+`,`.`,`,`,`0`,`1`,`2`,`3`,`a`,`s`,`d`,`f`,`A`,`S`,`D`,`F`,`:`,`^`,`!`) - take the next digit from the octal representation of *PI* and repeat this step.
