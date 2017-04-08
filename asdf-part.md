@@ -92,6 +92,6 @@ ooooooooooooo1ooooo1oooooooooooo1oooooooooooooooo110ooooooooooooooooo0oooooooooo
 ooooooooooooo10ooooo0oooooooooooo0ooooooooooooooo10ooooooooooooooooo1ooooooooooooooo11oooooooo
 ooooooooooooo1oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 ```
-Unfortunately, not one online interpreter of *asdf* exists, so you can check only on the [author's interpreter](http://www.mediafire.com/?81a0ttqr830c218).
+Unfortunately, not one online interpreter of *asdf* exists, so you can check only on the [author's interpreter](http://www.mediafire.com/?81a0ttqr830c218) ([local copy](https://github.com/kenrube/Esopoly/blob/master/sources/asdf/interpreter.exe)).
 
 Go [ahead](https://github.com/kenrube/Esopoly/wiki/123-part), conquer the second language of the same author.
